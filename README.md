@@ -22,7 +22,9 @@
 
 ## 安装
 
-发布到 npm 并通过社区目录收录后，可在 DSH 的插件市场搜索 `dsh-whale-relay` 安装；也可以把本包交给 DSH 的插件管理器安装。
+- **GitHub Release 预构建包**：从 [Releases](https://github.com/qcswsl/dsh-whale-relay/releases) 下载 `dsh-whale-relay.tgz`，交给 DSH 的插件管理器安装。
+- **DSH 插件市场**：社区目录收录后，可直接在市场搜索 `dsh-whale-relay` 安装。
+- **npm**：npm 分发随后推出；当前请优先使用上面的预构建包。
 
 本地开发时，在 profile 的插件目录使用 `link:` 指向本包；修改配置不需要重启，修改源码后需要重载插件/DSH。
 
