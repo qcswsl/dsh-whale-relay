@@ -1,0 +1,48 @@
+{
+  "name": "dsh-whale-relay",
+  "version": "0.1.0",
+  "description": "Global multi-group OpenAI-compatible relay tool for DeepSeek Harness: chat, image generation, image editing and a design workflow (whale_gpt).",
+  "author": "qcswsl",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "openai",
+    "chatgpt",
+    "image-generation",
+    "image-editing",
+    "design",
+    "relay"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qcswsl/dsh-whale-relay.git"
+  },
+  "homepage": "https://github.com/qcswsl/dsh-whale-relay#readme",
+  "bugs": {
+    "url": "https://github.com/qcswsl/dsh-whale-relay/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

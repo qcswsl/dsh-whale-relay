@@ -1,0 +1,12 @@
+{
+  "name": "dsh-whale-relay",
+  "description": "Global multi-group OpenAI-compatible relay tool for DeepSeek Harness: chat, image generation, editing and design (whale_gpt).",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-whale-relay",
+    "inject": [
+      "tools",
+      "attachments"
+    ]
+  }
+}
